@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <conio.h>
+
+void main() 
+{
+    char ch;
+    clrscr();
+    
+    printf("Here alphabet Z to A \n");
+    
+    for(ch='Z'; ch>='A'; ch--)
+    { 
+        printf("%5c", ch); 
+    }
+    
+    getch();
+}
